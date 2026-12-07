@@ -1,0 +1,134 @@
+<title>Elegance vizitka</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=DM+Sans:wght@400;600&display=swap">
+<style>
+/* Layout: one centered phone-width card; brand header on a charcoal band, contact actions first, details below. */
+:root{
+  --bg:#F3EEE5; --card:#FCFAF6; --ink:#23262D; --muted:#555A64; --line:#E2D9CA;
+  --band:#23262D; --band-ink:#F6F1E9; --band-muted:#C4C8D0;
+  --accent:#E07B2A; --accent-ink:#A8500F; --on-accent:#23262D;
+  --display:'Outfit','Arial Black',Arial,sans-serif; --body:'DM Sans',Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#16181C; --card:#1F2227; --ink:#F3EEE6; --muted:#B6BAC2; --line:#323640;
+  --band:#101216; --band-ink:#F6F1E9; --band-muted:#B6BAC2;
+  --accent:#F0954A; --accent-ink:#F0954A; --on-accent:#1A1C21; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16181C; --card:#1F2227; --ink:#F3EEE6; --muted:#B6BAC2; --line:#323640;
+  --band:#101216; --band-ink:#F6F1E9; --band-muted:#B6BAC2;
+  --accent:#F0954A; --accent-ink:#F0954A; --on-accent:#1A1C21; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;
+  padding-block:24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.card{max-width:520px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.top{background:var(--band);color:var(--band-ink);padding:40px 28px 32px}
+.mark{font-family:var(--display);font-weight:800;font-size:clamp(40px,12vw,56px);line-height:1;letter-spacing:.01em;margin:0}
+.mark span{color:var(--accent)}
+.sub{margin:10px 0 0;font-family:var(--display);font-weight:500;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--band-muted)}
+.co{margin:28px 0 0;font-size:20px;font-weight:600}
+.lead{margin:6px 0 0;color:var(--band-muted);font-size:16px}
+.body{padding:28px;display:flex;flex-direction:column;gap:28px}
+.actions{display:grid;grid-template-columns:1fr;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 20px;border-radius:12px;
+  font-weight:600;font-size:17px;text-decoration:none;border:2px solid var(--accent);color:var(--ink);background:transparent}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn:hover{filter:brightness(1.05)}
+.btn:focus-visible,.copy:focus-visible,.maplink:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h2{font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+.phone{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.num{font-family:var(--display);font-weight:700;font-size:28px;letter-spacing:.01em;font-variant-numeric:tabular-nums;user-select:all}
+.hint{margin:2px 0 0;color:var(--muted);font-size:15px}
+.copy{font:inherit;font-weight:600;font-size:15px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:10px;padding:8px 14px;cursor:pointer}
+.copy:hover{border-color:var(--accent)}
+.addr{margin:0;font-size:18px;user-select:all}
+.maplink{display:inline-block;margin-top:8px;color:var(--accent-ink);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-weight:600;font-size:16px}
+.points{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.points li{padding-left:20px;position:relative}
+.points li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+hr{border:0;border-top:1px solid var(--line);margin:0}
+.foot{padding:0 28px 28px;color:var(--muted);font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+@media (min-width:460px){.actions{grid-template-columns:1fr 1fr}.btn.primary{grid-column:1/-1}}
+@media (prefers-reduced-motion:no-preference){.btn{transition:filter .15s}}
+</style>
+
+<main class="card">
+  <header class="top">
+    <p class="mark"><span>EL</span>EGANCE</p>
+    <p class="sub">Classics Gentlemans Socks</p>
+    <p class="co">XUBILAY Textil Company</p>
+    <p class="lead">Paypoq va noski mahsulotlari: har qanday did va rang uchun.</p>
+  </header>
+
+  <div class="body">
+    <div class="actions">
+      <a class="btn primary" href="https://t.me/+998978738338" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 3.3 2.9 10.6c-1.3.5-1.3 1.3-.2 1.6l4.7 1.5 1.8 5.5c.2.6.4.8.9.8s.7-.2 1-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8L22.9 4.6c.3-1.2-.4-1.8-1.4-1.3ZM9 13.4l9.6-6c.5-.3.9-.1.5.2l-8 7.2-.3 3.3L9 13.4Z"/></svg>
+        Telegram orqali yozish
+      </a>
+      <a class="btn" href="https://wa.me/998978738338" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.6L3 21Z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.2-1.4-2-1-.9.7c-1-.4-2-1.4-2.4-2.4l.7-.9-1-2L9 8.5Z"/></svg>
+        WhatsApp
+      </a>
+      <a class="btn" href="tel:+998978738338">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+        Qo‘ng‘iroq qilish
+      </a>
+    </div>
+
+    <section>
+      <h2>Telefon</h2>
+      <div class="phone">
+        <span class="num" id="num">+998 97 873 8338</span>
+        <button class="copy" id="copy" type="button">Nusxalash</button>
+      </div>
+      <p class="hint">Telegram va WhatsApp</p>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>Manzil</h2>
+      <p class="addr">O‘zbekiston Respublikasi, Toshkent viloyati, Bo‘stonliq tumani, p-k Pargos</p>
+      <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Pargos%2C+Bostanlik+district%2C+Tashkent+region%2C+Uzbekistan" target="_blank" rel="noopener">Xaritada ochish</a>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>Mahsulotlar</h2>
+      <ul class="chips">
+        <li>Erkaklar</li><li>Ayollar</li><li>Sport</li><li>Bolalar</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Nima uchun biz</h2>
+      <ul class="points">
+        <li>Yaxshi sifatli materiallardan tayyorlangan</li>
+        <li>To‘g‘ridan-to‘g‘ri ishlab chiqaruvchidan</li>
+        <li>Hamyonbop narxlar</li>
+        <li>Butun dunyoga yetkazib berish</li>
+      </ul>
+    </section>
+  </div>
+
+  <p class="foot">Elegance · Xubilay Textil</p>
+</main>
+
+<script>
+(function(){
+  var btn=document.getElementById('copy'), num=document.getElementById('num'), t;
+  function done(msg){btn.textContent=msg;clearTimeout(t);t=setTimeout(function(){btn.textContent='Nusxalash'},1800)}
+  function select(){var r=document.createRange();r.selectNodeContents(num);var s=window.getSelection();s.removeAllRanges();s.addRange(r)}
+  btn.addEventListener('click',function(){
+    var text='+998978738338';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){done('Nusxalandi')},function(){select();done('Belgilandi')});
+    }else{select();done('Belgilandi')}
+  });
+})();
+</script>
